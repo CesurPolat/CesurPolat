@@ -1,21 +1,49 @@
-<h1>👋Hi There! I’m @CesurPolat</h1>
+# Cesur Polat
+### Full-Stack Developer | .NET, Angular & Node.js Specialist
 
-- 👀 I’m Full Stack Developer
-- 🌱 I’m currently learning TensorFlow
+<p align="left">
+  <a href="mailto:cesur.polat@cesurpolat.dev"><img src="https://img.shields.io/badge/Email-cesur.polat%40cesurpolat.dev-blue?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://linkedin.com/in/cesurpolat"><img src="https://img.shields.io/badge/LinkedIn-Cesur%20Polat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://github.com/CesurPolat"><img src="https://img.shields.io/badge/GitHub-CesurPolat-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
-<h1>📌My Skills:</h1>
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg"  title="HTML5" alt="HTML" width="40" height="40">&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg"  title="CSS3" alt="CSS" width="40" height="40">&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg"  title="Javascript" alt="Javascript" width="40" height="40">&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain.svg"  title="Firebase" alt="Firebase" width="40" height="40">&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg"  title="Nodejs" alt="Nodejs" width="40" height="40">&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/angularjs/angularjs-original.svg"  title="Angular" alt="Angular" width="40" height="40">&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg"  title="Flutter" alt="Flutter" width="40" height="40">&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg"  title="Python" alt="Python" width="40" height="40">&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg"  title="C#" alt="C#" width="40" height="40">&nbsp;
-</div> 
-<h1>📊My Stats:</h1>
+---
 
-![Top Langs](https://github-readme-stats.vercel.app/api?username=CesurPolat&theme=calm&hide_title=true&include_all_commits=true&show_icons=true)
-![](https://komarev.com/ghpvc/?username=CesurPolat&style=flat-square)
+### 🚀 Engineering Impact
+* **Performance:** Optimized HVAC calculation services, achieving a **90% reduction** in processing time through algorithm refactoring.
+* **Architecture:** Migrated legacy calculation systems into resilient **gRPC microservices** for enhanced scalability.
+* **Security:** Engineered multi-tenant identity systems and secure storage solutions using **JWT** and **.NET**.
+
+---
+
+### 🛠️ Technical Stack
+
+**Backend & Runtime**
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat&logo=dotnet&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat&logo=grpc&logoColor=white)
+![MSSQL](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
+
+**Frontend & Desktop**
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Flet](https://img.shields.io/badge/Flet-00ADEE?style=flat&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
+
+---
+
+### 📂 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[MiBudsClient](https://github.com/CesurPolat/MiBudsClient)** | A Python & Flet-based desktop client for Redmi Buds 6 Play. Features real-time battery tracking and low-latency mode via Bluetooth. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flet](https://img.shields.io/badge/-Flet-00ADEE?style=flat-square&logo=flutter&logoColor=white) ![Bluetooth](https://img.shields.io/badge/-Bluetooth-0082FC?style=flat-square&logo=bluetooth&logoColor=white) |
+| **[DubAI](https://github.com/CesurPolat/DubAI)** | AI-powered cross-platform application for transcription, translation, and automated dubbing using local ML models. | ![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white) |
+
+---
+
+<p align="center">
+  <i>"Code is the architecture of thought; to optimize is to honor the elegance of logic and the scarcity of time."</i>
+</p>
