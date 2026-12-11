@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-labelledby="title desc">
+<title id="title">Cesur Polat</title><desc id="desc">Full-Stack Developer — .NET, Angular and Node.js</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1019"/><stop offset="1" stop-color="#111b2c"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#557cf5" stop-opacity=".26"/><stop offset="1" stop-color="#557cf5" stop-opacity="0"/></radialGradient>
+ <linearGradient id="edge"><stop stop-color="#344056"/><stop offset=".5" stop-color="#819fff"/><stop offset="1" stop-color="#344056"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="12s" repeatCount="indefinite"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#9ab5f4" stroke-opacity=".075" fill="none"/></pattern>
+ <clipPath id="clip"><rect x="1" y="1" width="898" height="158" rx="13"/></clipPath>
+ <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient><mask id="mask"><rect width="900" height="160" fill="url(#fade)"/></mask>
+</defs>
+<rect x=".5" y=".5" width="899" height="159" rx="14" fill="url(#bg)" stroke="#344056"/>
+<g clip-path="url(#clip)">
+ <ellipse cx="760" cy="35" rx="320" ry="150" fill="url(#glow)"><animate attributeName="cx" values="760;520;760" dur="14s" repeatCount="indefinite"/></ellipse>
+ <rect x="350" width="550" height="160" fill="url(#grid)" mask="url(#mask)"/>
+ <g fill="none" stroke="#8da9fb" stroke-opacity=".22" stroke-width="1">
+ <path d="M580 160L650 90H728L818 0"/><path d="M650 160L705 105H785L890 0"/><path d="M755 160L815 100H900"/>
+ </g>
+ <g fill="none" stroke="#a5baff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="35 600">
+ <path d="M580 160L650 90H728L818 0"><animate attributeName="stroke-dashoffset" values="35;-450" dur="5s" repeatCount="indefinite"/></path>
+ <path d="M650 160L705 105H785L890 0"><animate attributeName="stroke-dashoffset" values="35;-450" dur="6s" begin="1s" repeatCount="indefinite"/></path>
+ </g>
+ <circle cx="728" cy="90" r="3" fill="#a5baff"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="785" cy="105" r="2.5" fill="#a5baff"/>
+ <rect x="0" y="158" width="900" height="2" fill="url(#edge)"/>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif">
+ <text x="30" y="87" font-size="43" font-weight="700" letter-spacing="-1.5" fill="#f4f7ff">Cesur Polat</text>
+ <text x="33" y="119" font-size="17" fill="#b2c0d6">Full-Stack Developer <tspan fill="#6f91ed">/</tspan> .NET, Angular &amp; Node.js</text>
+</g>
+<style>@media(prefers-reduced-motion:reduce){animate,animateTransform{display:none}}</style>
+</svg>
